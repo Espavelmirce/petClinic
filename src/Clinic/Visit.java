@@ -1,4 +1,4 @@
-package Clinic;
+package clinic;
 
 public class Visit {
 
